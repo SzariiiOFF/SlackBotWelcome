@@ -110,8 +110,4 @@ app.action('deny', async ({ ack, respond}) => {
     await respond("Looser.")
 });
 
-(async () => {
-    await app.start(process.env.PORT || 3000);
-
-    app.logger.info('Bot is running!');
-})();
+export default { fetch: receiver.fetch };
